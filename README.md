@@ -15,7 +15,7 @@
 
 - 🎓 Pursuing **B.Sc. Information Technology**
 - 💻 Aspiring Web Developer
-- 🌱 Currently learning **HTML, CSS, JavaScript, JAVA, Python, C++, Sql**
+- 🌱 Currently learning **HTML, CSS, JavaScript, JAVA, Python, C++, SQL**
 - 🚀 Interested in building useful projects
 - 🎯 Focused on learning, improving and growing as a developer
 - 🌐 Website: https://upendra-devspace.github.io/
