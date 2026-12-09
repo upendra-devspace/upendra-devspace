@@ -18,6 +18,9 @@
 - 🌱 Currently learning **HTML, CSS, JavaScript, JAVA, Python, C++, Sql**
 - 🚀 Interested in building useful projects
 - 🎯 Focused on learning, improving and growing as a developer
+- <p align="left">
+  🌐 Website: https://upendra-devspace.github.io/
+</p>
 
 ---
 
@@ -54,9 +57,6 @@
 
 <p align="left">
   📧 Email: upendra.devspace@gmail.com
-</p>
-<p align="left">
-  🌐 Website: https://upendra-devspace.github.io/
 </p>
 
 ---
